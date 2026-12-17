@@ -1,0 +1,4 @@
+interface:
+  display_name: "带货助手 · 网站正文"
+  short_description: "按商品链接顺序做一期网站正文，核对规格，润色回填并检查草稿"
+  default_prompt: "请用 $daihuo-body 按我给的商品链接做一期网站正文，使用我的网站预设，完成后给我预览，不投稿。"
